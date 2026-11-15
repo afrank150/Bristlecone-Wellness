@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Play, X, Check, Sparkles, Layers, ArrowRight } from 'lucide-react';
+import { Play, X, Sparkles, Layers, ArrowRight } from 'lucide-react';
 import { MODALITIES, SITE_INFO } from '../data/siteContent';
 
 export default function Modalities() {
@@ -16,39 +16,40 @@ export default function Modalities() {
             <Layers className="w-4 h-4" />
             <span>Holistic Treatment Modalities</span>
           </div>
-          <h2 className="font-display text-3xl sm:text-4xl text-[#1e3a2c] font-bold tracking-tight mb-4">
-            Traditional Modalities for Complete Well-Being
+          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-[#1e3a2c] font-bold tracking-tight mb-4">
+            Traditional Modalities for <span className="italic font-normal font-serif text-[#346e50]">Complete Well-Being</span>
           </h2>
           <p className="text-stone-600 text-base sm:text-lg leading-relaxed">
             Traditional Chinese Medicine utilizes a comprehensive spectrum of therapies. 
-            Depending on your specific pattern, treatments seamlessly integrate needling, suction, heat, bodywork, and herbal medicine.
+            Depending on your specific pattern, treatments seamlessly integrate needling, suction, heat, bodywork, and botanical medicine.
           </p>
         </div>
 
-        {/* Modalities Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+        {/* Modalities Arched Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7 sm:gap-8">
           {MODALITIES.map((item) => (
             <div
               key={item.id}
-              className="group flex flex-col bg-[#faf9f5] rounded-2xl overflow-hidden border border-stone-200/80 hover:border-emerald-300 shadow-sm hover:shadow-md transition-all duration-300"
+              className="group flex flex-col bg-[#faf9f5] rounded-t-full rounded-b-[2rem] p-3 pb-6 border border-stone-200/90 hover:border-emerald-300 shadow-sm hover:shadow-lg transition-all duration-300"
             >
-              {/* Image Container with Badge & Video trigger if present */}
-              <div className="relative h-48 w-full overflow-hidden bg-stone-200">
+              {/* Arched Window Image Frame */}
+              <div className="relative h-60 w-full rounded-t-full rounded-b-2xl overflow-hidden bg-stone-100 mb-4">
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
                 
-                <span className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-stone-800 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-sm">
+                {/* Pill Badge */}
+                <span className="absolute top-4 left-1/2 -translate-x-1/2 bg-white/95 backdrop-blur-sm text-stone-800 text-[10px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                   {item.badge}
                 </span>
 
                 {item.video && (
                   <button
                     onClick={() => setActiveVideo(item.video)}
-                    className="absolute bottom-3 right-3 flex items-center gap-1.5 bg-[#2a5740]/90 hover:bg-[#1e3a2c] text-white text-xs font-medium px-2.5 py-1.5 rounded-full shadow-md backdrop-blur-sm transition"
+                    className="absolute bottom-3 right-3 flex items-center gap-1.5 bg-[#2a5740]/90 hover:bg-[#1e3a2c] text-white text-[11px] font-medium px-3 py-1.5 rounded-full shadow-md backdrop-blur-sm transition"
                     title="Watch clinical demonstration video"
                   >
                     <Play className="w-3 h-3 fill-current" />
@@ -58,17 +59,17 @@ export default function Modalities() {
               </div>
 
               {/* Card Body */}
-              <div className="p-5 flex-1 flex flex-col justify-between">
+              <div className="px-3 flex-1 flex flex-col justify-between text-center">
                 <div>
                   <h3 className="font-display text-lg font-bold text-stone-900 group-hover:text-[#2a5740] transition-colors mb-2">
                     {item.name}
                   </h3>
-                  <p className="text-stone-600 text-sm leading-relaxed mb-4">
+                  <p className="text-stone-600 text-xs sm:text-sm leading-relaxed mb-4">
                     {item.shortDesc}
                   </p>
                 </div>
 
-                <div className="pt-3 border-t border-stone-200/60 flex items-center justify-between text-xs">
+                <div className="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs">
                   <button
                     onClick={() => setSelectedModality(item)}
                     className="text-[#346e50] font-semibold hover:text-[#1e3a2c] flex items-center gap-1 transition"
@@ -80,7 +81,7 @@ export default function Modalities() {
                     href={SITE_INFO.appointmentUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-stone-500 hover:text-stone-800 transition"
+                    className="text-stone-500 hover:text-stone-900 font-medium transition"
                   >
                     Schedule
                   </a>
@@ -90,40 +91,40 @@ export default function Modalities() {
           ))}
         </div>
 
-        {/* Clinical Video Showcase Banner */}
-        <div className="mt-16 bg-[#f0f7f3] rounded-3xl p-6 sm:p-10 border border-emerald-100 flex flex-col lg:flex-row items-center justify-between gap-6">
+        {/* Arched Video Showcase Banner */}
+        <div className="mt-16 bg-[#eef4f0] rounded-[2.5rem] p-8 sm:p-12 border border-[#2a5740]/15 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="space-y-2 text-center lg:text-left">
-            <span className="text-xs uppercase font-bold tracking-wider text-[#346e50]">
-              See The Practice in Action
+            <span className="text-xs uppercase font-bold tracking-widest text-[#346e50]">
+              Authentic Clinical Practice
             </span>
-            <h3 className="font-display text-xl sm:text-2xl font-bold text-stone-900">
+            <h3 className="font-display text-2xl sm:text-3xl font-bold text-stone-900">
               Curious what a treatment looks like?
             </h3>
-            <p className="text-stone-600 text-sm max-w-xl">
-              Watch authentic video footage inside our clinic showing acupuncture, cupping, and restorative bodywork.
+            <p className="text-stone-600 text-sm sm:text-base max-w-xl">
+              Watch real video clips inside our clinic showing gentle acupuncture, cupping, and restorative orthopedic bodywork.
             </p>
           </div>
           <div className="flex flex-wrap justify-center gap-3">
             <button
               onClick={() => setActiveVideo('/assets/videos/acupuncture.mp4')}
-              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full border border-stone-200 shadow-sm transition"
+              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-semibold px-5 py-3 rounded-full border border-stone-200 shadow-sm transition"
             >
               <Play className="w-3.5 h-3.5 text-[#346e50] fill-current" />
-              <span>Acupuncture</span>
+              <span>Acupuncture Demo</span>
             </button>
             <button
               onClick={() => setActiveVideo('/assets/videos/cupping.mp4')}
-              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full border border-stone-200 shadow-sm transition"
+              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-semibold px-5 py-3 rounded-full border border-stone-200 shadow-sm transition"
             >
               <Play className="w-3.5 h-3.5 text-[#346e50] fill-current" />
-              <span>Cupping</span>
+              <span>Cupping Therapy</span>
             </button>
             <button
               onClick={() => setActiveVideo('/assets/videos/clientwork.mp4')}
-              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full border border-stone-200 shadow-sm transition"
+              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-semibold px-5 py-3 rounded-full border border-stone-200 shadow-sm transition"
             >
               <Play className="w-3.5 h-3.5 text-[#346e50] fill-current" />
-              <span>Bodywork</span>
+              <span>Orthopedic Bodywork</span>
             </button>
           </div>
         </div>
@@ -133,10 +134,10 @@ export default function Modalities() {
       {/* Video Modal Player */}
       {activeVideo && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm animate-in fade-in duration-200">
-          <div className="relative w-full max-w-3xl bg-black rounded-2xl overflow-hidden shadow-2xl">
+          <div className="relative w-full max-w-3xl bg-black rounded-3xl overflow-hidden shadow-2xl border border-white/10">
             <button
               onClick={() => setActiveVideo(null)}
-              className="absolute top-3 right-3 z-10 p-2 rounded-full bg-black/60 text-white hover:bg-black transition"
+              className="absolute top-4 right-4 z-10 p-2 rounded-full bg-black/70 text-white hover:bg-black transition"
               aria-label="Close video"
             >
               <X className="w-5 h-5" />
@@ -154,17 +155,17 @@ export default function Modalities() {
       {/* Modality Details Modal */}
       {selectedModality && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200">
-          <div className="relative w-full max-w-lg bg-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-stone-200">
+          <div className="relative w-full max-w-lg bg-white rounded-[2.5rem] p-7 sm:p-9 shadow-2xl border border-stone-200">
             <button
               onClick={() => setSelectedModality(null)}
-              className="absolute top-4 right-4 p-2 rounded-full text-stone-500 hover:bg-stone-100 transition"
+              className="absolute top-5 right-5 p-2 rounded-full text-stone-500 hover:bg-stone-100 transition"
               aria-label="Close details"
             >
               <X className="w-5 h-5" />
             </button>
             
             <div className="flex items-center gap-2 mb-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#346e50] bg-emerald-50 px-2.5 py-0.5 rounded-full">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#346e50] bg-emerald-50 px-3 py-1 rounded-full">
                 {selectedModality.badge}
               </span>
             </div>
@@ -188,7 +189,7 @@ export default function Modalities() {
                 href={SITE_INFO.appointmentUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 bg-[#2a5740] hover:bg-[#1e3a2c] text-white text-sm font-medium px-5 py-2.5 rounded-full shadow transition"
+                className="inline-flex items-center gap-1.5 bg-[#2a5740] hover:bg-[#1e3a2c] text-white text-sm font-medium px-6 py-3 rounded-full shadow transition"
               >
                 <span>Schedule This Modality</span>
               </a>

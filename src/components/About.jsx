@@ -1,16 +1,18 @@
 import React from 'react';
-import { Award, CheckCircle2, Trees, Sparkles, BookOpen } from 'lucide-react';
+import { Award, CheckCircle2, Trees, Sparkles, BookOpen, Heart } from 'lucide-react';
 import { ABOUT_BRISTLECONE, PRACTITIONER_BIO, SITE_INFO } from '../data/siteContent';
 
 export default function About() {
   return (
     <section id="about" className="py-20 sm:py-28 bg-[#faf9f5] border-b border-stone-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-28">
         
         {/* PART 1: The Bristlecone Philosophy */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          {/* Content (Left) */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 text-[#346e50] text-sm font-semibold tracking-wider uppercase">
+            <div className="inline-flex items-center gap-2 text-[#346e50] text-xs sm:text-sm font-bold tracking-wider uppercase">
               <Trees className="w-4 h-4 text-[#468966]" />
               <span>Ancient Wisdom & Modern Resilience</span>
             </div>
@@ -19,22 +21,23 @@ export default function About() {
               {ABOUT_BRISTLECONE.title}
             </h2>
 
-            <div className="space-y-4 text-stone-700 text-base sm:text-lg leading-relaxed">
+            <div className="space-y-4 text-stone-700 text-base sm:text-lg leading-relaxed font-normal">
               {ABOUT_BRISTLECONE.paragraphs.map((para, i) => (
                 <p key={i}>{para}</p>
               ))}
             </div>
 
+            {/* Arched Quote Box */}
             <div className="pt-2">
-              <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-sm flex items-start gap-4">
-                <div className="p-2.5 rounded-xl bg-emerald-50 text-[#2a5740] shrink-0">
-                  <Sparkles className="w-6 h-6" />
+              <div className="p-6 rounded-3xl bg-white border border-stone-200/80 shadow-sm flex items-start gap-4">
+                <div className="p-3 rounded-full bg-emerald-50 text-[#2a5740] shrink-0">
+                  <Sparkles className="w-5 h-5" />
                 </div>
                 <div>
                   <h4 className="font-display font-bold text-stone-900 text-base">
                     Ancient Lineage • Proven Results
                   </h4>
-                  <p className="text-stone-600 text-sm mt-1">
+                  <p className="text-stone-600 text-sm mt-1 leading-relaxed">
                     Just as the Bristlecone pine thrives through the harshest Colorado winters, Traditional Chinese Medicine has sustained human vitality for millennia by treating root causes, not just surface symptoms.
                   </p>
                 </div>
@@ -42,51 +45,64 @@ export default function About() {
             </div>
           </div>
 
-          <div className="lg:col-span-5">
-            <div className="relative mx-auto max-w-md lg:max-w-none">
-              {/* Decorative background framing */}
-              <div className="absolute -inset-4 bg-gradient-to-tr from-[#94c4a8]/30 to-[#d5be9f]/40 rounded-3xl -rotate-2 -z-10" />
-              <div className="rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-stone-100">
+          {/* Arched Image (Right) */}
+          <div className="lg:col-span-5 flex justify-center">
+            <div className="relative w-full max-w-[340px] sm:max-w-[380px]">
+              
+              {/* Offset arched frame outline */}
+              <div className="absolute -inset-3 rounded-t-full rounded-b-[2rem] border-2 border-[#2a5740]/25 translate-x-4 translate-y-4 -z-10" />
+              
+              {/* Soft organic tinted backdrop */}
+              <div className="absolute -inset-1 rounded-t-full rounded-b-[2rem] bg-[#e3ece6] -z-10" />
+
+              {/* Arched Photo */}
+              <div className="relative rounded-t-full rounded-b-[1.75rem] overflow-hidden shadow-xl border-4 border-white bg-stone-100 aspect-[3/4.2]">
                 <img
                   src="/assets/images/2025_bristleconebranding-255.jpg"
-                  alt="Acupuncturist providing gentle healing care"
-                  className="w-full h-[420px] object-cover object-center"
+                  alt="Acupuncturist caring for patient"
+                  className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
                 />
               </div>
-              <div className="absolute -bottom-6 -right-6 bg-white p-4 rounded-xl shadow-lg border border-stone-200 hidden sm:flex items-center gap-3">
-                <img src="/assets/logo.svg" alt="Tree Emblem" className="w-10 h-10 object-contain" />
-                <div>
-                  <p className="text-xs uppercase font-bold tracking-wider text-[#2a5740]">Symbol of Vitality</p>
-                  <p className="text-xs text-stone-500">Rooted in resilience since 2018</p>
-                </div>
+
+              {/* Floating Circular Badge */}
+              <div className="absolute -bottom-6 -left-6 bg-white p-4 rounded-full shadow-lg border border-stone-100 w-28 h-28 flex flex-col items-center justify-center text-center">
+                <img src="/assets/logo.svg" alt="Tree Emblem" className="w-8 h-8 object-contain mb-0.5" />
+                <span className="text-[9px] uppercase font-bold tracking-widest text-[#2a5740]">Resilience</span>
               </div>
             </div>
           </div>
         </div>
 
-        {/* PART 2: Meet Corinne Lohss */}
-        <div className="bg-white rounded-3xl p-8 sm:p-12 lg:p-16 shadow-sm border border-stone-200">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        {/* PART 2: Meet Corinne Lohss - Signature Showit Arched Feature */}
+        <div className="bg-white rounded-[2.5rem] p-8 sm:p-12 lg:p-16 shadow-sm border border-stone-200/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
             
-            {/* Portrait Image */}
+            {/* Arched Portrait Column */}
             <div className="lg:col-span-5 flex flex-col items-center">
-              <div className="relative w-full max-w-sm">
-                <div className="absolute -inset-3 bg-[#468966]/15 rounded-3xl rotate-1 -z-10" />
-                <div className="rounded-2xl overflow-hidden shadow-md border-4 border-white bg-stone-100">
+              <div className="relative w-full max-w-[320px] sm:max-w-[360px]">
+                
+                {/* Secondary arched decorative backdrop */}
+                <div className="absolute -inset-3 rounded-t-full rounded-b-[2.5rem] bg-[#eef4f0] -rotate-2 -z-10" />
+                <div className="absolute -inset-3 rounded-t-full rounded-b-[2.5rem] border border-[#346e50]/20 translate-x-3 translate-y-3 -z-10" />
+
+                {/* Arched Portrait Image */}
+                <div className="rounded-t-full rounded-b-[2rem] overflow-hidden shadow-lg border-4 border-white bg-stone-100 aspect-[3/4.4]">
                   <img
                     src={PRACTITIONER_BIO.portraitImage}
                     alt="Corinne Lohss, Licensed Acupuncturist"
-                    className="w-full h-[460px] object-cover object-top"
+                    className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-700"
                   />
                 </div>
-                <div className="mt-4 text-center">
+
+                {/* Subtitle pill beneath portrait */}
+                <div className="mt-5 text-center">
                   <h3 className="font-display text-2xl font-bold text-stone-900">
                     {PRACTITIONER_BIO.name}
                   </h3>
-                  <p className="text-sm font-semibold text-[#346e50]">
+                  <p className="text-sm font-semibold text-[#346e50] tracking-wide mt-0.5">
                     {PRACTITIONER_BIO.credentials}
                   </p>
-                  <p className="text-xs text-stone-500 mt-0.5">
+                  <p className="text-xs text-stone-500 uppercase tracking-widest mt-1">
                     {PRACTITIONER_BIO.role}
                   </p>
                 </div>
@@ -100,8 +116,9 @@ export default function About() {
                 <span>Meet Your Practitioner</span>
               </div>
 
-              <h3 className="font-display text-2xl sm:text-3xl text-[#1e3a2c] font-bold tracking-tight">
-                Empathetic, Root-Cause Care Tailored to You
+              <h3 className="font-display text-3xl sm:text-4xl text-[#1e3a2c] font-bold tracking-tight leading-tight">
+                Empathetic, Root-Cause Care <br className="hidden sm:inline" />
+                <span className="italic font-normal font-serif text-[#346e50]">tailored to you</span>
               </h3>
 
               <div className="space-y-4 text-stone-700 text-sm sm:text-base leading-relaxed">
@@ -110,14 +127,14 @@ export default function About() {
                 ))}
               </div>
 
-              {/* Certifications and Credentials */}
+              {/* Rounded Credential Tags */}
               <div className="pt-4 border-t border-stone-100 space-y-3">
                 <h4 className="text-xs font-bold uppercase tracking-wider text-stone-900">
-                  Credentials & Advanced Training
+                  Credentials & Clinical Background
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-stone-700">
                   {PRACTITIONER_BIO.certifications.map((cert, idx) => (
-                    <div key={idx} className="flex items-start gap-2">
+                    <div key={idx} className="flex items-start gap-2 bg-[#faf9f5] p-2.5 rounded-xl border border-stone-200/60">
                       <CheckCircle2 className="w-4 h-4 text-[#468966] shrink-0 mt-0.5" />
                       <span>{cert}</span>
                     </div>
@@ -125,12 +142,12 @@ export default function About() {
                 </div>
               </div>
 
-              <div className="pt-2">
+              <div className="pt-3">
                 <a
                   href={SITE_INFO.appointmentUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[#2a5740] hover:bg-[#1e3a2c] text-white text-sm font-medium px-6 py-3 rounded-full shadow transition"
+                  className="inline-flex items-center gap-2 bg-[#2a5740] hover:bg-[#1e3a2c] text-white text-sm font-medium px-7 py-3.5 rounded-full shadow transition"
                 >
                   <span>Book an Initial Session with Corinne</span>
                 </a>

@@ -37,7 +37,7 @@ export default function Conditions() {
             return (
               <div
                 key={idx}
-                className="bg-white rounded-3xl p-7 sm:p-8 shadow-sm border border-stone-200 hover:border-emerald-300 transition-all duration-300 flex flex-col justify-between"
+                className="bg-white rounded-[2.5rem] p-8 shadow-sm border border-stone-200/90 hover:border-emerald-300 transition-all duration-300 flex flex-col justify-between"
               >
                 <div>
                   <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-[#2a5740] flex items-center justify-center mb-5">
@@ -78,9 +78,9 @@ export default function Conditions() {
           })}
 
           {/* Custom Question Card */}
-          <div className="bg-gradient-to-br from-[#1e3a2c] to-[#2a5740] rounded-3xl p-7 sm:p-8 shadow-md text-white flex flex-col justify-between">
+          <div className="bg-gradient-to-br from-[#1e3a2c] to-[#2a5740] rounded-[2.5rem] p-8 shadow-md text-white flex flex-col justify-between">
             <div>
-              <div className="w-12 h-12 rounded-2xl bg-white/10 text-emerald-300 flex items-center justify-center mb-5">
+              <div className="w-12 h-12 rounded-full bg-white/10 text-emerald-300 flex items-center justify-center mb-5">
                 <MessageSquare className="w-6 h-6" />
               </div>
               <h3 className="font-display text-xl font-bold text-white mb-3">

@@ -27,10 +27,10 @@ export default function Pricing() {
           {PRICING_PLANS.map((plan, index) => (
             <div
               key={index}
-              className={`rounded-3xl p-7 flex flex-col justify-between transition-all duration-300 ${
+              className={`rounded-[2.5rem] p-8 flex flex-col justify-between transition-all duration-300 ${
                 plan.popular
                   ? 'bg-gradient-to-b from-stone-900 to-[#1e3a2c] text-white shadow-xl ring-2 ring-[#468966] relative scale-100 lg:-translate-y-2'
-                  : 'bg-[#faf9f5] text-stone-800 border border-stone-200 hover:border-emerald-300 shadow-sm'
+                  : 'bg-[#faf9f5] text-stone-800 border border-stone-200/90 hover:border-emerald-300 shadow-sm'
               }`}
             >
               {plan.popular && (
@@ -74,7 +74,7 @@ export default function Pricing() {
                   href={plan.bookingLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-sm font-semibold transition-all shadow ${
+                  className={`w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full text-sm font-semibold transition-all shadow ${
                     plan.popular
                       ? 'bg-[#468966] hover:bg-[#346e50] text-white'
                       : 'bg-[#2a5740] hover:bg-[#1e3a2c] text-white'

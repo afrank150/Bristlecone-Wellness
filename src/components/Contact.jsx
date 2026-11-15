@@ -45,7 +45,7 @@ export default function Contact() {
           
           {/* Left Column: Clinic Details & Map */}
           <div className="lg:col-span-6 space-y-8">
-            <div className="bg-[#faf9f5] rounded-3xl p-8 border border-stone-200 shadow-sm space-y-6">
+            <div className="bg-[#faf9f5] rounded-[2.5rem] p-8 sm:p-10 border border-stone-200/90 shadow-sm space-y-6">
               <h3 className="font-display text-2xl font-bold text-stone-900">
                 Clinic Information
               </h3>
@@ -128,7 +128,7 @@ export default function Contact() {
             </div>
 
             {/* Embedded Google Map */}
-            <div className="rounded-3xl overflow-hidden border border-stone-200 shadow-sm h-72 w-full bg-stone-100">
+            <div className="rounded-[2.5rem] overflow-hidden border border-stone-200/90 shadow-sm h-72 w-full bg-stone-100">
               <iframe
                 title="Bristlecone Wellness Clinic Location"
                 src={SITE_INFO.mapEmbedUrl}
@@ -144,7 +144,7 @@ export default function Contact() {
 
           {/* Right Column: Contact Inquiry Form */}
           <div className="lg:col-span-6">
-            <div className="bg-[#faf9f5] rounded-3xl p-8 sm:p-10 border border-stone-200 shadow-sm">
+            <div className="bg-[#faf9f5] rounded-[2.5rem] p-8 sm:p-10 border border-stone-200/90 shadow-sm">
               <h3 className="font-display text-2xl font-bold text-stone-900 mb-2">
                 Send Us a Message
               </h3>
@@ -220,7 +220,7 @@ export default function Contact() {
 
                   <button
                     type="submit"
-                    className="w-full inline-flex items-center justify-center gap-2 bg-[#2a5740] hover:bg-[#1e3a2c] text-white font-medium py-3.5 px-6 rounded-xl shadow transition duration-200"
+                    className="w-full inline-flex items-center justify-center gap-2 bg-[#2a5740] hover:bg-[#1e3a2c] text-white font-medium py-3.5 px-6 rounded-full shadow transition duration-200"
                   >
                     <Send className="w-4 h-4" />
                     <span>Send Message</span>
