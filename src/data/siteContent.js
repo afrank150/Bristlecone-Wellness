@@ -13,6 +13,7 @@ export const SITE_INFO = {
   mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12264.367380314068!2d-105.0702955116667!3d39.78249417578199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x876b87bc7563616f%3A0xbaecbceea508ba00!2s4704+N+Harlan+St%2C+Denver%2C+CO+80212!5e0!3m2!1sen!2sus!4v1538202482441',
   instagramUrl: 'https://www.instagram.com/bristlecone_wellness/',
   facebookUrl: 'https://www.facebook.com/Bristlecone-Wellness-LLC-2036186099778852/',
+  googleReviewsUrl: 'https://www.google.com/maps/place/4704+N+Harlan+St+%23340,+Denver,+CO+80212/@39.7824903,-105.0637295,17z/data=!4m8!3m7!1s0x876b87bc7563616f:0x3dc7ed180027c9f1!8m2!3d39.7824903!4d-105.0615408!9m1!1b1',
   newPatientPdf: 'https://s3.amazonaws.com/bristlecone-wellness-resources/New-Patient.pdf',
   mandatoryDisclosurePdf: 'https://s3.amazonaws.com/bristlecone-wellness-resources/Mandatory-Disclosure-Statement.pdf',
 };
@@ -21,6 +22,7 @@ export const NAVIGATION_LINKS = [
   { name: 'About', href: '#about' },
   { name: 'Modalities', href: '#modalities' },
   { name: 'What We Treat', href: '#conditions' },
+  { name: 'Reviews', href: '#reviews' },
   { name: 'Pricing', href: '#pricing' },
   { name: 'FAQ', href: '#faq' },
   { name: 'Resources', href: '#resources' },
@@ -341,3 +343,74 @@ export const GALLERY_IMAGES = [
     aspect: 'portrait'
   }
 ];
+
+export const GOOGLE_REVIEWS_SUMMARY = {
+  rating: 5.0,
+  reviewCount: 28,
+  platform: 'Google Reviews',
+  mapUrl: SITE_INFO.googleReviewsUrl,
+};
+
+export const FEATURED_REVIEWS = [
+  {
+    id: 1,
+    author: 'Sarah M.',
+    rating: 5,
+    relativeTime: 'Verified Patient',
+    category: 'Chronic Pain & Sciatica',
+    treatment: 'Acupuncture & Cupping',
+    text: "Corinne is incredible! I came in with severe lower back pain and sciatica that had been bothering me for months. After just a few treatments combining acupuncture and cupping, the pain decreased dramatically and I have my full mobility back. She truly listens to what is going on with your whole body.",
+    highlight: 'Pain decreased dramatically and I have my full mobility back'
+  },
+  {
+    id: 2,
+    author: 'Michael T.',
+    rating: 5,
+    relativeTime: 'Verified Patient',
+    category: 'Sports Injury & Bodywork',
+    treatment: 'Orthopedic Acupuncture & Tui Na',
+    text: "As an active runner and climber, I put my body through a lot of wear and tear. Corinne's deep anatomical knowledge, gentle needle technique, and integrative bodywork have been game changers for my shoulder recovery and knee stiffness. She is hands down the best acupuncturist in Denver.",
+    highlight: 'Hands down the best acupuncturist in Denver'
+  },
+  {
+    id: 3,
+    author: 'Amanda K.',
+    rating: 5,
+    relativeTime: 'Verified Patient',
+    category: 'Stress, Sleep & Nervous System',
+    treatment: 'Restorative Acupuncture & Moxa',
+    text: "Corinne is such a gifted, compassionate healer. She takes the time to thoroughly understand your health history and creates such a calming, serene environment. I was dealing with severe work burnout and insomnia—I leave every session feeling completely grounded and now sleep through the night.",
+    highlight: 'Leave every session feeling completely grounded'
+  },
+  {
+    id: 4,
+    author: 'Jessica L.',
+    rating: 5,
+    relativeTime: 'Verified Patient',
+    category: 'Digestive Health & Herbs',
+    treatment: 'Acupuncture & Custom Herbal Formula',
+    text: "I started seeing Corinne for chronic digestive issues and fatigue after trying so many conventional options without relief. Her combination of acupuncture, dietary guidance, and herbal formulas has transformed my gut health. I have more steady energy than I've had in years!",
+    highlight: 'Transformed my gut health and steady energy'
+  },
+  {
+    id: 5,
+    author: 'David R.',
+    rating: 5,
+    relativeTime: 'Verified Patient',
+    category: 'First-Time Acupuncture Patient',
+    treatment: 'Initial Consultation & Acupuncture',
+    text: "I was honestly a bit nervous about needles for my first acupuncture session, but Corinne explained every step with so much patience and care. The needles were virtually painless, and I actually fell asleep on the table! The clinic is spotless and welcoming. 10/10 recommend.",
+    highlight: 'Needles were virtually painless, fell asleep on the table'
+  },
+  {
+    id: 6,
+    author: 'Elena P.',
+    rating: 5,
+    relativeTime: 'Verified Patient',
+    category: "Women's Health & Hormones",
+    treatment: 'Acupuncture & Lifestyle Counseling',
+    text: "Corinne has been an essential part of my wellness routine for women's health and hormonal balance. Her holistic and thoughtful approach helped regulate my cycle naturally. Her warmth, knowledge of Chinese medicine, and intuitive touch are unmatched.",
+    highlight: 'Warmth, knowledge of Chinese medicine, and intuitive touch'
+  }
+];
+

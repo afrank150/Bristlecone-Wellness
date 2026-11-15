@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Modalities from './components/Modalities';
 import Conditions from './components/Conditions';
+import Testimonials from './components/Testimonials';
 import Pricing from './components/Pricing';
 import FAQ from './components/FAQ';
 import Resources from './components/Resources';
@@ -20,6 +21,7 @@ export default function App() {
         <About />
         <Modalities />
         <Conditions />
+        <Testimonials />
         <Pricing />
         <FAQ />
         <Resources />
