@@ -9,6 +9,8 @@ bristlecone-wellness.code-workspace
 
 # production
 /build
+/dist
+.vite
 
 # misc
 .DS_Store
