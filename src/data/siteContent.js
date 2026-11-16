@@ -32,9 +32,8 @@ export const NAVIGATION_LINKS = [
 export const ABOUT_BRISTLECONE = {
   title: 'Why Bristlecone Wellness?',
   paragraphs: [
-    "Bristlecone Wellness is the place for you to connect with your body's innate ability to heal itself by tapping into your own internal resources and allowing for imbalance to return to balance.",
-    "Bristlecone pines are some of the oldest living trees on Earth—the oldest clocking in around 4,000 to 5,000 years old, about as ancient as the lineage of acupuncture and Chinese Medicine itself. These extraordinary trees withstand severe high-altitude elements, rocky soil, drought, and lightning strikes, yet continue to flourish year after year. To many, the ancient Bristlecone symbolizes resilience, longevity, and endurance.",
-    "At Bristlecone Wellness, our core purpose is to guide and support you in cultivating your own optimal health, resilience, and vitality. Whether navigating chronic pain, recovering from acute injury, balancing digestive health, supporting hormonal balance, or seeking grounding emotional well-being, we help you activate your innate healing capacity."
+    "Bristlecone Wellness is a space to connect with your body's innate ability to heal. Bristlecone pines are among the oldest living trees on Earth—living over 4,000 years, about as ancient as Chinese Medicine itself. Thriving through harsh alpine elements, drought, and lightning strikes, they symbolize endurance, longevity, and resilience.",
+    "Our purpose is to help you cultivate that same resilience in your own health. Whether you are navigating chronic pain, recovering from an injury, balancing digestion, or seeking emotional well-being, we help you restore balance and activate your body's natural capacity to thrive."
   ],
 };
 
