@@ -14,9 +14,9 @@ export default function Hero() {
           {/* Left: Editorial Content */}
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
             {/* Eyebrow Badge */}
-            <div className="inline-flex items-center gap-2.5 bg-[#1e3a2c] text-white px-4 py-2 rounded-full text-xs sm:text-sm font-semibold tracking-wide shadow-md">
-              <Sparkles className="w-4 h-4 text-[#d5be9f] shrink-0" />
-              <span>Acupuncture & Traditional Chinese Medicine <span className="text-[#88b99b] mx-1">•</span> Denver, CO</span>
+            <div className="inline-flex items-center gap-2.5 bg-white text-[#1e3a2c] border-2 border-[#2a5740] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold tracking-wide shadow-md">
+              <Sparkles className="w-4 h-4 text-[#346e50] shrink-0" />
+              <span>Acupuncture & Traditional Chinese Medicine <span className="text-[#468966] mx-1.5">•</span> Denver, CO</span>
             </div>
 
             {/* Editorial Headline */}
