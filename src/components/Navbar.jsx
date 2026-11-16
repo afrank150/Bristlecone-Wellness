@@ -47,10 +47,16 @@ export default function Navbar() {
       <div className="bg-[#1e3a2c] text-stone-200 text-xs py-2 px-4 sm:px-8 border-b border-pine-800">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
           <div className="flex items-center gap-4 text-stone-300">
-            <span className="flex items-center gap-1.5 hover:text-white transition">
+            <a
+              href={SITE_INFO.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={`View clinic location at ${SITE_INFO.address}, ${SITE_INFO.cityStateZip} on Google Maps`}
+              className="flex items-center gap-1.5 hover:text-white transition underline-offset-2 hover:underline cursor-pointer"
+            >
               <MapPin className="w-3.5 h-3.5 text-pine-300" />
               <span>Northwest Denver, CO (Near Sloan's Lake)</span>
-            </span>
+            </a>
             <span className="hidden md:inline text-stone-500">•</span>
             <a href={`tel:${SITE_INFO.phone}`} className="flex items-center gap-1.5 hover:text-white transition">
               <Phone className="w-3.5 h-3.5 text-pine-300" />
