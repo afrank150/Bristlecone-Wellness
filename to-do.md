@@ -1,5 +1,9 @@
 ## To Do List
 
+* [ ] **Verify and update clinic suite number**: Check current suite number at 4704 N Harlan St (currently listed as #410 in codebase, but Google Maps listing displays Suite #340). Once confirmed, update in `src/data/siteContent.js`.
+
+### Legacy 2018 Notes
+
 * ~~Add email and social media to banner~~
 * ~~Figure out how to not use componentWillMount~~
 * ~~Open links in a new tab~~
