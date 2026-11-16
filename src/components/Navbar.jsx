@@ -1,10 +1,12 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, Phone, Calendar, Clock, MapPin } from 'lucide-react';
 import { SITE_INFO, NAVIGATION_LINKS } from '../data/siteContent';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const textRef = useRef(null);
+  const [logoHeight, setLogoHeight] = useState(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -12,6 +14,29 @@ export default function Navbar() {
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    if (!textRef.current) return;
+
+    const updateSize = () => {
+      if (textRef.current) {
+        const height = textRef.current.getBoundingClientRect().height;
+        if (height > 0) {
+          setLogoHeight(height);
+        }
+      }
+    };
+
+    updateSize();
+
+    if (document.fonts) {
+      document.fonts.ready.then(updateSize);
+    }
+
+    const observer = new ResizeObserver(updateSize);
+    observer.observe(textRef.current);
+    return () => observer.disconnect();
   }, []);
 
   const closeMenu = () => setIsOpen(false);
@@ -56,13 +81,20 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Logo and Brand Title */}
-          <a href="#" className="flex items-center gap-3 group">
+          <a href="#" className="flex items-center gap-2.5 group">
             <img
               src="/assets/logo.svg"
               alt="Bristlecone Wellness Logo"
-              className="w-10 h-10 object-contain transition-transform duration-300 group-hover:scale-105"
+              style={{
+                height: logoHeight ? `${logoHeight}px` : '1.2em',
+                width: 'auto',
+              }}
+              className="object-contain shrink-0 transition-transform duration-300 group-hover:scale-105"
             />
-            <span className="font-display text-xl sm:text-2xl font-bold tracking-wider text-[#1e3a2c] leading-tight">
+            <span
+              ref={textRef}
+              className="font-display text-xl sm:text-2xl font-bold tracking-wider text-[#1e3a2c] leading-tight select-none"
+            >
               Bristlecone Wellness
             </span>
           </a>
