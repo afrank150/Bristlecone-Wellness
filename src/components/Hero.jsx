@@ -13,10 +13,13 @@ export default function Hero() {
           
           {/* Left: Editorial Content */}
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-            {/* Eyebrow Badge */}
-            <div className="inline-flex items-center gap-2.5 bg-white text-[#1e3a2c] border-2 border-[#2a5740] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold tracking-wide shadow-md">
+            {/* Editorial Eyebrow Label */}
+            <div className="inline-flex items-center justify-center lg:justify-start gap-2.5 text-[#2a5740]">
+              <span className="w-8 h-[2px] bg-[#468966] rounded-full shrink-0 hidden sm:inline-block" />
               <Sparkles className="w-4 h-4 text-[#346e50] shrink-0" />
-              <span>Acupuncture & Traditional Chinese Medicine <span className="text-[#468966] mx-1.5">•</span> Denver, CO</span>
+              <span className="text-xs sm:text-sm font-bold tracking-[0.14em] uppercase text-[#1e3a2c]">
+                Acupuncture & Traditional Chinese Medicine <span className="text-[#468966] mx-1 font-normal">•</span> Denver, CO
+              </span>
             </div>
 
             {/* Editorial Headline */}
