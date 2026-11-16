@@ -13,7 +13,7 @@ export const SITE_INFO = {
   mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12264.367380314068!2d-105.0702955116667!3d39.78249417578199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x876b87bc7563616f%3A0xbaecbceea508ba00!2s4704+N+Harlan+St%2C+Denver%2C+CO+80212!5e0!3m2!1sen!2sus!4v1538202482441',
   instagramUrl: 'https://www.instagram.com/bristlecone_wellness/',
   facebookUrl: 'https://www.facebook.com/Bristlecone-Wellness-LLC-2036186099778852/',
-  googleReviewsUrl: 'https://www.google.com/maps/place/4704+N+Harlan+St+%23340,+Denver,+CO+80212/@39.7824903,-105.0637295,17z/data=!4m8!3m7!1s0x876b87bc7563616f:0x3dc7ed180027c9f1!8m2!3d39.7824903!4d-105.0615408!9m1!1b1',
+  googleReviewsUrl: 'https://www.google.com/maps/place/4704+N+Harlan+St+%23410,+Denver,+CO+80212/@39.7824903,-105.0637295,17z/data=!4m8!3m7!1s0x876b87bc7563616f:0x3dc7ed180027c9f1!8m2!3d39.7824903!4d-105.0615408!9m1!1b1',
   newPatientPdf: 'https://s3.amazonaws.com/bristlecone-wellness-resources/New-Patient.pdf',
   mandatoryDisclosurePdf: 'https://s3.amazonaws.com/bristlecone-wellness-resources/Mandatory-Disclosure-Statement.pdf',
 };
