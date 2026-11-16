@@ -28,7 +28,7 @@ export default function Hero() {
             {/* Subheading */}
             <p className="text-stone-600 text-base sm:text-lg sm:leading-relaxed max-w-xl mx-auto lg:mx-0 font-normal">
               Tapping into your body’s natural resilience to transform chronic pain and imbalance into lasting vitality. 
-              Personalized, root-cause healing in a serene Northwest Denver sanctuary.
+              Personalized, root-cause healing in a serene Northwest Denver clinic.
             </p>
 
             {/* CTA Buttons */}
