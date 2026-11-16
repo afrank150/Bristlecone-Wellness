@@ -68,42 +68,43 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right: Signature Showit Arched Image Composition */}
-          <div className="lg:col-span-5 flex justify-center">
-            <div className="relative w-full max-w-[360px] sm:max-w-[400px]">
+          {/* Right: Layered Editorial Photo Collage */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div className="relative w-full max-w-[380px] sm:max-w-[420px] pb-6 pr-4 sm:pr-0">
               
-              {/* Outer decorative arch ring */}
-              <div className="absolute -inset-4 rounded-t-full rounded-b-[2.5rem] border-2 border-[#346e50]/20 translate-x-3 translate-y-3 -z-10" />
+              {/* Soft tilted background layer for depth */}
+              <div className="absolute inset-0 rounded-[2.5rem] bg-[#e4ede7] -rotate-2 -z-10 translate-x-2 translate-y-2" />
               
-              {/* Soft warm shadow backdrop */}
-              <div className="absolute -inset-1 rounded-t-full rounded-b-[2.5rem] bg-[#e6ede8] -z-10" />
-
-              {/* Main Arched Window Photo */}
-              <div className="relative rounded-t-full rounded-b-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-stone-100 aspect-[3/4.2]">
+              {/* Main Primary Image: Acupuncture in action */}
+              <div className="relative rounded-[2.25rem] overflow-hidden shadow-2xl border-4 border-white bg-stone-100 aspect-[3/3.9]">
                 <img
-                  src="/assets/images/2025_bristleconebranding-201.jpg"
-                  alt="Bristlecone Wellness Clinic Space and Care"
+                  src="/assets/images/2025_bristleconebranding-223.jpg"
+                  alt="Acupuncture treatment at Bristlecone Wellness"
                   className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-60" />
-
-                {/* Floating pill badge at bottom */}
-                <div className="absolute bottom-5 left-4 right-4 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl shadow-lg border border-stone-100 flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#f0f7f3] flex items-center justify-center text-[#2a5740] shrink-0">
-                    <img src="/assets/logo.svg" alt="Pine" className="w-6 h-6 object-contain" />
-                  </div>
-                  <div>
-                    <p className="text-xs font-bold text-stone-900 font-display">A Sanctuary for Healing</p>
-                    <p className="text-[11px] text-stone-500">Denver, Colorado • Est. 2018</p>
-                  </div>
-                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-50" />
               </div>
 
-              {/* Floating circular detail badge top-left */}
-              <div className="absolute -top-3 -left-4 sm:-left-6 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white p-2 shadow-xl border border-stone-100 flex flex-col items-center justify-center text-center -rotate-6 animate-pulse">
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#346e50]">Master of</span>
-                <span className="text-xs sm:text-sm font-bold text-stone-900 font-display">Oriental</span>
-                <span className="text-[10px] font-medium text-stone-500">Medicine</span>
+              {/* Overlapping Secondary Image: Serene Clinic Space */}
+              <div className="absolute -bottom-6 -left-6 sm:-left-8 w-44 sm:w-52 h-44 sm:h-52 rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-stone-100 z-10 group">
+                <img
+                  src="/assets/images/2025_bristleconebranding-201.jpg"
+                  alt="Serene clinic space"
+                  className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-50" />
+                <span className="absolute bottom-2.5 left-3 text-[11px] font-bold text-white tracking-wide drop-shadow">
+                  Clinic Space
+                </span>
+              </div>
+
+              {/* Floating Top-Right Credibility Seal */}
+              <div className="absolute -top-4 -right-2 sm:-right-4 bg-white/95 backdrop-blur-md px-3.5 py-2 rounded-2xl shadow-xl border border-stone-100 flex items-center gap-2.5 z-20">
+                <img src="/assets/logo.svg" alt="Pine" className="w-5 h-5 object-contain" />
+                <div className="text-left">
+                  <p className="text-[11px] font-bold text-[#1e3a2c] leading-tight">Denver, CO</p>
+                  <p className="text-[10px] text-stone-500 font-medium">Est. 2018</p>
+                </div>
               </div>
 
             </div>
