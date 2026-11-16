@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, ArrowDown, Sparkles, ShieldCheck, HeartHandshake, CheckCircle2 } from 'lucide-react';
+import { Calendar, ArrowDown, ShieldCheck, HeartHandshake, CheckCircle2 } from 'lucide-react';
 import { SITE_INFO } from '../data/siteContent';
 
 export default function Hero() {
@@ -14,13 +14,9 @@ export default function Hero() {
           {/* Left: Editorial Content */}
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
             {/* Editorial Eyebrow Label */}
-            <div className="inline-flex items-center justify-center lg:justify-start gap-2.5 text-[#2a5740]">
-              <span className="w-8 h-[2px] bg-[#468966] rounded-full shrink-0 hidden sm:inline-block" />
-              <Sparkles className="w-4 h-4 text-[#346e50] shrink-0" />
-              <span className="text-xs sm:text-sm font-bold tracking-[0.14em] uppercase text-[#1e3a2c]">
-                Acupuncture & Traditional Chinese Medicine <span className="text-[#468966] mx-1 font-normal">•</span> Denver, CO
-              </span>
-            </div>
+            <p className="text-xs sm:text-sm font-bold tracking-[0.14em] uppercase text-[#1e3a2c]">
+              Acupuncture & Traditional Chinese Medicine <span className="text-[#468966] mx-1 font-normal">•</span> Denver, CO
+            </p>
 
             {/* Editorial Headline */}
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl text-[#1e3a2c] font-bold tracking-tight leading-[1.12]">
