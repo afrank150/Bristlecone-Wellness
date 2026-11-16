@@ -59,17 +59,12 @@ export default function Navbar() {
           <a href="#" className="flex items-center gap-3 group">
             <img
               src="/assets/logo.svg"
-              alt="Bristlecone Wellness Pine Logo"
+              alt="Bristlecone Wellness Logo"
               className="w-10 h-10 object-contain transition-transform duration-300 group-hover:scale-105"
             />
-            <div className="flex flex-col">
-              <span className="font-display text-xl sm:text-2xl font-bold tracking-wider text-[#1e3a2c] leading-tight">
-                BRISTLECONE
-              </span>
-              <span className="text-[10px] tracking-[0.25em] uppercase text-stone-500 font-medium">
-                Wellness & Acupuncture
-              </span>
-            </div>
+            <span className="font-display text-xl sm:text-2xl font-bold tracking-wider text-[#1e3a2c] leading-tight">
+              Bristlecone Wellness
+            </span>
           </a>
 
           {/* Desktop Nav Links */}
