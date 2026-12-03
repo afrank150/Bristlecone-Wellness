@@ -5,16 +5,16 @@ set -e
 # Bristlecone Wellness - Push-Button Production Deploy Script
 # ==============================================================================
 
-# Configuration defaults
-BUCKET_NAME="${S3_BUCKET_NAME:-bristlecone-wellness}"
-DISTRIBUTION_ID="${CLOUDFRONT_DISTRIBUTION_ID:-}"
-
 # Load optional local environment file if present (.deploy.env)
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 if [ -f "$SCRIPT_DIR/.deploy.env" ]; then
   # shellcheck source=/dev/null
   source "$SCRIPT_DIR/.deploy.env"
 fi
+
+# Configuration defaults (populated from .deploy.env or environment variables)
+BUCKET_NAME="${S3_BUCKET_NAME:-bristlecone-wellness}"
+DISTRIBUTION_ID="${CLOUDFRONT_DISTRIBUTION_ID:-}"
 
 echo "========================================================"
 echo "  Bristlecone Wellness: Production Deploy"
@@ -38,6 +38,8 @@ fi
 
 CALLER_ARN=$(aws sts get-caller-identity --query "Arn" --output text)
 echo "    Authenticated as: $CALLER_ARN"
+echo "    Target Bucket: s3://$BUCKET_NAME"
+echo "    CloudFront Distribution: ${DISTRIBUTION_ID:-None}"
 
 # ------------------------------------------------------------------------------
 # 2. Check Git Cleanliness
@@ -69,10 +71,16 @@ if [ -z "$TAG" ]; then
   fi
 fi
 
-# Verify tag doesn't already exist locally or remotely
+# Verify if tag already exists locally or remotely
+TAG_EXISTS=false
 if git rev-parse "$TAG" >/dev/null 2>&1; then
-  echo "Error: Tag '$TAG' already exists locally. Please choose a new version."
-  exit 1
+  TAG_EXISTS=true
+  echo "    Notice: Tag '$TAG' already exists locally."
+  read -r -p "    Overwrite existing tag '$TAG' on this release? (y/N): " OVERWRITE_TAG
+  if [[ ! "$OVERWRITE_TAG" =~ ^[Yy]$ ]]; then
+    echo "Aborted. Please choose a new version."
+    exit 1
+  fi
 fi
 
 if [ -z "$NOTES" ]; then
@@ -120,8 +128,13 @@ fi
 # ------------------------------------------------------------------------------
 echo ""
 echo "--> 4/4: Tagging release in GitHub ($TAG)..."
-git tag -a "$TAG" -m "$NOTES"
-git push origin "$TAG"
+if [ "$TAG_EXISTS" = true ]; then
+  git tag -f -a "$TAG" -m "$NOTES"
+  git push -f origin "$TAG"
+else
+  git tag -a "$TAG" -m "$NOTES"
+  git push origin "$TAG"
+fi
 
 # If GitHub CLI (gh) is installed, also publish a formal GitHub Release
 if command -v gh &> /dev/null; then
