@@ -33,20 +33,20 @@ export default function Contact() {
             <span>Location & Appointments</span>
           </div>
           <h2 className="font-display text-3xl sm:text-4xl text-[#1e3a2c] font-bold tracking-tight mb-4">
-            Visit the Clinic or Get in Touch
+            Schedule a Visit or Get in Touch
           </h2>
           <p className="text-stone-600 text-base sm:text-lg leading-relaxed">
-            Bristlecone Wellness is located in Northwest Denver, convenient to Edgewater, Sloan's Lake, the Highlands, and Wheat Ridge.
+            Bristlecone Wellness welcomes patients by appointment in Northwest Denver, convenient to Edgewater, Sloan's Lake, the Highlands, and Wheat Ridge.
           </p>
         </div>
 
-        {/* Contact Content Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        {/* Contact Content Grid: Clinic Details & Inquiry Form */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 items-stretch mb-8 sm:mb-10">
           
-          {/* Left Column: Clinic Details & Map */}
-          <div className="lg:col-span-6 space-y-8">
-            <div className="bg-[#faf9f5] rounded-[2.5rem] p-8 sm:p-10 border border-stone-200/90 shadow-sm space-y-6">
-              <h3 className="font-display text-2xl font-bold text-stone-900">
+          {/* Left Column: Clinic Details */}
+          <div className="bg-[#faf9f5] rounded-[2.5rem] p-8 sm:p-10 border border-stone-200/90 shadow-sm flex flex-col justify-between space-y-6">
+            <div>
+              <h3 className="font-display text-2xl font-bold text-stone-900 mb-6">
                 Clinic Information
               </h3>
 
@@ -113,38 +113,24 @@ export default function Contact() {
                   </div>
                 </div>
               </div>
-
-              <div className="pt-4 border-t border-stone-200">
-                <a
-                  href={SITE_INFO.appointmentUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 bg-[#2a5740] hover:bg-[#1e3a2c] text-white font-medium py-3.5 px-6 rounded-2xl shadow transition"
-                >
-                  <Calendar className="w-4 h-4 text-emerald-200" />
-                  <span>Book Appointment in Acuity</span>
-                </a>
-              </div>
             </div>
 
-            {/* Embedded Google Map */}
-            <div className="rounded-[2.5rem] overflow-hidden border border-stone-200/90 shadow-sm h-72 w-full bg-stone-100">
-              <iframe
-                title="Bristlecone Wellness Clinic Location"
-                src={SITE_INFO.mapEmbedUrl}
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen=""
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
+            <div className="pt-6 border-t border-stone-200">
+              <a
+                href={SITE_INFO.appointmentUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full inline-flex items-center justify-center gap-2 bg-[#2a5740] hover:bg-[#1e3a2c] text-white font-medium py-3.5 px-6 rounded-2xl shadow transition"
+              >
+                <Calendar className="w-4 h-4 text-emerald-200" />
+                <span>Book Appointment in Acuity</span>
+              </a>
             </div>
           </div>
 
           {/* Right Column: Contact Inquiry Form */}
-          <div className="lg:col-span-6">
-            <div className="bg-[#faf9f5] rounded-[2.5rem] p-8 sm:p-10 border border-stone-200/90 shadow-sm">
+          <div className="bg-[#faf9f5] rounded-[2.5rem] p-8 sm:p-10 border border-stone-200/90 shadow-sm flex flex-col justify-between">
+            <div>
               <h3 className="font-display text-2xl font-bold text-stone-900 mb-2">
                 Send Us a Message
               </h3>
@@ -230,6 +216,29 @@ export default function Contact() {
             </div>
           </div>
 
+        </div>
+
+        {/* Full-Width Embedded Google Map */}
+        <div className="relative rounded-[2.5rem] overflow-hidden border border-stone-200/90 shadow-sm h-80 sm:h-96 lg:h-[420px] w-full bg-stone-100 group">
+          <iframe
+            title="Bristlecone Wellness Clinic Location"
+            src={SITE_INFO.mapEmbedUrl}
+            width="100%"
+            height="100%"
+            style={{ border: 0 }}
+            allowFullScreen=""
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+          <a
+            href={SITE_INFO.mapUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="absolute bottom-4 right-4 bg-white/95 hover:bg-white text-[#1e3a2c] text-xs font-semibold px-4 py-2.5 rounded-full shadow-md border border-stone-200/80 flex items-center gap-1.5 transition-all duration-200 hover:shadow-lg"
+          >
+            <span>Open in Google Maps</span>
+            <ExternalLink className="w-3.5 h-3.5 text-[#2a5740]" />
+          </a>
         </div>
 
       </div>

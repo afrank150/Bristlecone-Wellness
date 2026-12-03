@@ -1,11 +1,11 @@
 import React from 'react';
-import { Award, CheckCircle2, Trees, Sparkles, BookOpen, Heart } from 'lucide-react';
+import { CheckCircle2, Trees, UserRound } from 'lucide-react';
 import { ABOUT_BRISTLECONE, PRACTITIONER_BIO, SITE_INFO } from '../data/siteContent';
 
 export default function About() {
   return (
     <section id="about" className="py-20 sm:py-28 bg-[#faf9f5] border-b border-stone-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-28">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 sm:space-y-20 lg:space-y-28">
         
         {/* PART 1: The Bristlecone Philosophy */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
@@ -27,26 +27,30 @@ export default function About() {
               ))}
             </div>
 
-            {/* Arched Quote Box */}
+            {/* Callout Box with Bristlecone Pine Photo */}
             <div className="pt-2">
-              <div className="p-6 rounded-3xl bg-white border border-stone-200/80 shadow-sm flex items-start gap-4">
-                <div className="p-3 rounded-full bg-emerald-50 text-[#2a5740] shrink-0">
-                  <Sparkles className="w-5 h-5" />
+              <div className="p-5 sm:p-6 rounded-3xl bg-white border border-stone-200/80 shadow-sm flex items-start gap-4 sm:gap-5">
+                <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden shrink-0 shadow-md border-2 border-white isolate [transform:translateZ(0)] bg-stone-100 group">
+                  <img
+                    src="/assets/images/bristlecone.jpeg"
+                    alt="Ancient Bristlecone Pine tree in Colorado"
+                    className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500"
+                  />
                 </div>
                 <div>
                   <h4 className="font-display font-bold text-stone-900 text-base">
                     Ancient Lineage • Proven Results
                   </h4>
                   <p className="text-stone-600 text-sm mt-1 leading-relaxed">
-                    Just as the Bristlecone pine thrives through the harshest Colorado winters, Traditional Chinese Medicine has sustained human vitality for millennia by treating root causes, not just surface symptoms.
+                    Just as bristlecone pines are a symbol of how living organisms have adapted their physiology to withstand harsh conditions and changes in their environment, Traditional Chinese Medicine (TCM) has sustained human vitality for millennia by understanding how changes in our bodies and environments impacts our health and thusly treats the underlying causes not just surface symptoms. TCM focuses on the root AND the branch, and has adapted over the years making it still applicable in today’s world.
                   </p>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Arched Image (Right) */}
-          <div className="lg:col-span-5 flex justify-center">
+          {/* Arched Image (Right - visible on desktop, hidden on mobile to avoid vertical photo stacking) */}
+          <div className="hidden lg:flex lg:col-span-5 justify-center">
             <div className="relative w-full max-w-[340px] sm:max-w-[380px]">
               
               {/* Offset arched frame outline */}
@@ -56,7 +60,7 @@ export default function About() {
               <div className="absolute -inset-1 rounded-t-full rounded-b-[2rem] bg-[#e3ece6] -z-10" />
 
               {/* Arched Photo */}
-              <div className="relative rounded-t-full rounded-b-[1.75rem] overflow-hidden shadow-xl border-4 border-white bg-stone-100 aspect-[3/4.2]">
+              <div className="relative rounded-t-full rounded-b-[1.75rem] overflow-hidden isolate [transform:translateZ(0)] shadow-xl border-4 border-white bg-stone-100 aspect-[3/4.2]">
                 <img
                   src="/assets/images/2025_bristleconebranding-255.jpg"
                   alt="Acupuncturist caring for patient"
@@ -86,7 +90,7 @@ export default function About() {
                 <div className="absolute -inset-3 rounded-t-full rounded-b-[2.5rem] border border-[#346e50]/20 translate-x-3 translate-y-3 -z-10" />
 
                 {/* Arched Portrait Image */}
-                <div className="rounded-t-full rounded-b-[2rem] overflow-hidden shadow-lg border-4 border-white bg-stone-100 aspect-[3/4.4]">
+                <div className="rounded-t-full rounded-b-[2rem] overflow-hidden isolate [transform:translateZ(0)] shadow-lg border-4 border-white bg-stone-100 aspect-[3/4.4]">
                   <img
                     src={PRACTITIONER_BIO.portraitImage}
                     alt="Corinne Lohss, Licensed Acupuncturist"
@@ -112,7 +116,7 @@ export default function About() {
             {/* Bio Content */}
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 text-[#468966] text-xs sm:text-sm font-bold tracking-wider uppercase">
-                <BookOpen className="w-4 h-4" />
+                <UserRound className="w-4 h-4" />
                 <span>Meet Your Practitioner</span>
               </div>
 

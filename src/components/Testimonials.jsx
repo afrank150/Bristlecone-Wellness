@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Star, CheckCircle, ExternalLink, MessageSquare, Quote, Heart, Calendar } from 'lucide-react';
 import { GOOGLE_REVIEWS_SUMMARY, FEATURED_REVIEWS, SITE_INFO } from '../data/siteContent';
+import { useReviewsSummary } from '../hooks/useReviewsSummary';
 
 // Google "G" logo SVG
 function GoogleIcon({ className = "w-5 h-5" }) {
@@ -26,24 +27,28 @@ function GoogleIcon({ className = "w-5 h-5" }) {
   );
 }
 
-export default function Testimonials() {
-  const [selectedFilter, setSelectedFilter] = useState('All');
+// Helper to get clean initials (e.g., "Kristina Funck" -> "KF")
+function getInitials(name) {
+  const parts = name.trim().split(/\s+/);
+  if (parts.length >= 2) {
+    return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+  }
+  return name.slice(0, 2).toUpperCase();
+}
 
-  const categories = ['All', 'Pain & Injuries', 'Stress & Sleep', 'Digestion', "Women's Health"];
+export default function Testimonials() {
+  const [selectedFilter, setSelectedFilter] = useState('All Reviews');
+  const reviewsSummary = useReviewsSummary();
+
+  const categories = ['All Reviews', 'Pain Relief & Bodywork', 'Stress & Holistic Care'];
 
   const filteredReviews = FEATURED_REVIEWS.filter((item) => {
-    if (selectedFilter === 'All') return true;
-    if (selectedFilter === 'Pain & Injuries') {
-      return item.category.includes('Pain') || item.category.includes('Sports');
+    if (selectedFilter === 'All Reviews') return true;
+    if (selectedFilter === 'Pain Relief & Bodywork') {
+      return item.category.includes('Pain') || item.treatment.includes('Bodywork') || item.treatment.includes('Cupping');
     }
-    if (selectedFilter === 'Stress & Sleep') {
-      return item.category.includes('Stress') || item.category.includes('First-Time');
-    }
-    if (selectedFilter === 'Digestion') {
-      return item.category.includes('Digestive');
-    }
-    if (selectedFilter === "Women's Health") {
-      return item.category.includes("Women's");
+    if (selectedFilter === 'Stress & Holistic Care') {
+      return item.category.includes('Stress') || item.category.includes('Holistic') || item.treatment.includes('Holistic') || item.treatment.includes('Chinese Medicine');
     }
     return true;
   });
@@ -75,7 +80,7 @@ export default function Testimonials() {
             <div>
               <div className="flex items-center justify-center md:justify-start gap-2 mb-1">
                 <span className="text-2xl sm:text-3xl font-extrabold text-stone-900 font-display">
-                  {GOOGLE_REVIEWS_SUMMARY.rating.toFixed(1)}
+                  {reviewsSummary.rating.toFixed(1)}
                 </span>
                 <div className="flex items-center text-amber-400">
                   {[...Array(5)].map((_, i) => (
@@ -84,7 +89,7 @@ export default function Testimonials() {
                 </div>
               </div>
               <p className="text-xs sm:text-sm text-stone-600 font-medium">
-                Flawless 5.0 Rating based on <strong className="text-stone-900">{GOOGLE_REVIEWS_SUMMARY.reviewCount} verified Google Reviews</strong>
+                Flawless {reviewsSummary.rating.toFixed(1)} Rating based on <strong className="text-stone-900">{reviewsSummary.reviewCount} verified Google Reviews</strong>
               </p>
             </div>
           </div>
@@ -132,7 +137,9 @@ export default function Testimonials() {
           {filteredReviews.map((review) => (
             <div
               key={review.id}
-              className="bg-white rounded-3xl p-7 border border-stone-200 hover:border-emerald-300 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+              className={`bg-white rounded-3xl p-7 border border-stone-200 hover:border-emerald-300 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between ${
+                filteredReviews.length === 5 && review.id === 1 ? 'md:col-span-2 lg:col-span-2' : ''
+              }`}
             >
               <div>
                 {/* Top: 5 Stars & Treatment Tag */}
@@ -164,14 +171,14 @@ export default function Testimonials() {
               <div className="pt-4 border-t border-stone-100 flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#94c4a8] to-[#468966] text-white font-bold text-xs flex items-center justify-center shadow-inner">
-                    {review.author.slice(0, 2)}
+                    {getInitials(review.author)}
                   </div>
                   <div>
                     <h4 className="font-display font-bold text-stone-900 text-sm">
                       {review.author}
                     </h4>
                     <p className="text-[11px] text-stone-500">
-                      {review.category}
+                      Verified Patient • {review.category}
                     </p>
                   </div>
                 </div>

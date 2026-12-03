@@ -8,12 +8,12 @@ export const SITE_INFO = {
   address: '4704 N Harlan St. #410',
   cityStateZip: 'Denver, CO 80212',
   locationDetails: 'Conveniently located in Northwest Denver / Edgewater, just minutes from Sloan\'s Lake.',
-  appointmentUrl: 'https://app.acuityscheduling.com/schedule.php?owner=16704045',
-  mapUrl: 'https://goo.gl/maps/jDcazp6anXm',
-  mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12264.367380314068!2d-105.0702955116667!3d39.78249417578199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x876b87bc7563616f%3A0xbaecbceea508ba00!2s4704+N+Harlan+St%2C+Denver%2C+CO+80212!5e0!3m2!1sen!2sus!4v1538202482441',
+  appointmentUrl: 'https://app.acuityscheduling.com/schedule/c038d098',
+  mapUrl: 'https://www.google.com/maps/place/Bristlecone+Wellness/@39.7824903,-105.0637295,17z/data=!4m16!1m9!3m8!1s0x876b87bb8aac0a0d:0xd0c6eabc6c0b1351!2s4704+N+Harlan+St+%23410,+Denver,+CO+80212!3b1!8m2!3d39.7825049!4d-105.0616094!10e3!16s%2Fg%2F11nsw6trh9!3m5!1s0x876b878c11f2bc1d:0xe8574de9fcbe7d52!8m2!3d39.7825049!4d-105.0616094!16s%2Fg%2F11gvwsrh3_?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D',
+  mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3066.091395914041!2d-105.0637295!3d39.7824903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x876b878c11f2bc1d%3A0xe8574de9fcbe7d52!2sBristlecone%20Wellness!5e0!3m2!1sen!2sus!4v1711000000000',
   instagramUrl: 'https://www.instagram.com/bristlecone_wellness/',
   facebookUrl: 'https://www.facebook.com/Bristlecone-Wellness-LLC-2036186099778852/',
-  googleReviewsUrl: 'https://www.google.com/maps/place/4704+N+Harlan+St+%23410,+Denver,+CO+80212/@39.7824903,-105.0637295,17z/data=!4m8!3m7!1s0x876b87bc7563616f:0x3dc7ed180027c9f1!8m2!3d39.7824903!4d-105.0615408!9m1!1b1',
+  googleReviewsUrl: 'https://www.google.com/maps/place/Bristlecone+Wellness/@39.7824903,-105.0637295,17z/data=!4m16!1m9!3m8!1s0x876b87bb8aac0a0d:0xd0c6eabc6c0b1351!2s4704+N+Harlan+St+%23410,+Denver,+CO+80212!3b1!8m2!3d39.7825049!4d-105.0616094!10e3!16s%2Fg%2F11nsw6trh9!3m5!1s0x876b878c11f2bc1d:0xe8574de9fcbe7d52!8m2!3d39.7825049!4d-105.0616094!16s%2Fg%2F11gvwsrh3_?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D',
   newPatientPdf: 'https://s3.amazonaws.com/bristlecone-wellness-resources/New-Patient.pdf',
   mandatoryDisclosurePdf: 'https://s3.amazonaws.com/bristlecone-wellness-resources/Mandatory-Disclosure-Statement.pdf',
 };
@@ -32,26 +32,25 @@ export const NAVIGATION_LINKS = [
 export const ABOUT_BRISTLECONE = {
   title: 'Why Bristlecone Wellness?',
   paragraphs: [
-    "Bristlecone Wellness is a space to connect with your body's innate ability to heal. Bristlecone pines are among the oldest living trees on Earth—living over 4,000 years, about as ancient as Chinese Medicine itself. Thriving through harsh alpine elements, drought, and lightning strikes, they symbolize endurance, longevity, and resilience.",
-    "Our purpose is to help you cultivate that same resilience in your own health. Whether you are navigating chronic pain, recovering from an injury, balancing digestion, or seeking emotional well-being, we help you restore balance and activate your body's natural capacity to thrive."
+    "The name for this clinic was inspired by bristlecone pine trees. They are among the oldest living trees on Earth, some living over 4,000 years, which is about as ancient as Chinese Medicine itself. Thriving through harsh alpine elements, drought, and even lightning strikes, they symbolize endurance, longevity, and resilience.",
+    "Our purpose at Bristlecone Wellness is to help you cultivate resilience in your own health. It is a space to connect with your body's innate ability to heal through the modalities of Traditional Chinese Medicine. Whether you are navigating chronic pain, recovering from an injury, dealing with fertility/women’s health issues, balancing digestion, or seeking emotional well-being, we help you restore balance and activate your body's natural capacity to thrive."
   ],
 };
 
 export const PRACTITIONER_BIO = {
   name: 'Corinne Lohss',
-  credentials: 'L.Ac., MSOM, Dipl. Ac. (NCCAOM)',
+  credentials: 'L.Ac., MSOM, Dipl. Ac. (NCBAHM)',
   role: 'Founder & Licensed Acupuncturist',
   portraitImage: '/assets/images/headshot.jpg',
   bio: [
-    "Corinne came to Traditional Chinese Medicine (TCM) after a dedicated journey to find a truly fulfilling, integrative path in healthcare. She always knew she wanted to be a healer—one who looks at the whole individual rather than simply managing isolated symptoms.",
-    "Corinne trained at Southwest Acupuncture College in Boulder, Colorado, earning a Master of Science in Oriental Medicine (MSOM) in 2018. She is nationally board-certified by the National Certification Commission for Acupuncture and Oriental Medicine (NCCAOM) and licensed by the State of Colorado.",
-    "Her treatments seamlessly weave together the full spectrum of TCM modalities—including sterile filiform acupuncture, cupping, gua sha, moxibustion (moxa), Shiatsu, Tui Na medical bodywork, lifestyle and nutritional counseling, and custom herbal medicine formulas. Corinne also holds certifications in Thai massage therapy and yoga instruction, bringing deep anatomical understanding and mindful bodywork to every session.",
-    "Corinne focuses on sports and orthopedic injuries, chronic and acute pain management, digestive rehabilitation, women's health, and nervous system regulation. Every treatment is thoughtfully tailored to meet you exactly where you are."
+    "Corinne was drawn to Traditional Chinese Medicine by a desire to practice true whole-person healthcare, focusing on root causes rather than just managing symptoms. She earned her Master of Science in Oriental Medicine from Southwest Acupuncture College in Boulder in 2018, and is nationally board-certified (NCBAHM) and licensed in Colorado.",
+    "Her treatments combine acupuncture, electric stimulation, cupping, gua sha, moxibustion, herbal medicine, and medical bodywork such as Shiatsu and Tui Na. With additional certifications in Thai massage and yoga instruction, Corinne brings a strong anatomical foundation and mindful touch to her clinical work.",
+    "She focuses on sports and orthopedic injuries, chronic and acute pain, digestive health, women's health, and nervous system regulation, tailoring each treatment to meet you where you are."
   ],
   certifications: [
     'Master of Science in Oriental Medicine (SWAC Boulder, 2018)',
     'Licensed Acupuncturist (L.Ac.) - State of Colorado',
-    'NCCAOM Board Certified Diplomat in Acupuncture',
+    'NCBAHM Board Certified Diplomat in Acupuncture',
     'Clean Needle Technique (CNT) Certified',
     'Certified Thai Massage Therapist & Yoga Instructor'
   ]
@@ -72,7 +71,7 @@ export const MODALITIES = [
     name: 'Cupping Therapy',
     shortDesc: 'Decompressive suction technique that releases myofascial adhesions, pulls fresh blood to tissues, and melts tight muscles.',
     fullDesc: 'Cupping applies gentle negative pressure to create suction on the skin and underlying fascia. Unlike deep tissue massage which uses compression, cupping gently decompresses tissues, breaks up stubborn scar tissue and adhesions, and accelerates lymphatic drainage.',
-    image: '/assets/images/2025_bristleconebranding-172.jpg',
+    image: '/assets/images/2025_bristleconebranding-135.jpg',
     video: '/assets/videos/cupping.mp4',
     badge: 'Myofascial Release'
   },
@@ -81,7 +80,8 @@ export const MODALITIES = [
     name: 'Moxibustion (Moxa)',
     shortDesc: 'Gentle, deeply warming herb therapy using Artemisia Vulgaris (mugwort) to invigorate circulation and strengthen immunity.',
     fullDesc: 'Moxibustion is the therapeutic burning of dried Artemisia Vulgaris (mugwort) held safely above the skin or on needle handles. Moxa generates a penetrating infrared heat that relieves cold and damp joint pain, improves digestive peristalsis, and boosts immune response.',
-    image: '/assets/images/2025_bristleconebranding-143.jpg',
+    image: '/assets/images/2025_bristleconebranding-188.jpg',
+    video: '/assets/videos/moxibustion.mp4',
     badge: 'Restorative Warmth'
   },
   {
@@ -89,7 +89,8 @@ export const MODALITIES = [
     name: 'Gua Sha',
     shortDesc: 'Smooth instrument-assisted fascial scraping that clears stagnant fluids, softens tight muscles, and reduces acute pain.',
     fullDesc: 'Gua Sha is an instrument-assisted soft tissue therapy similar to modern Graston technique. Using a smooth jade or medical-grade tool, gentle strokes over lubricated skin clear fascial stagnation, improve microcirculation, and accelerate tissue recovery.',
-    image: '/assets/images/2025_bristleconebranding-25.jpg',
+    image: '/assets/images/2025_bristleconebranding-56.jpg',
+    video: '/assets/videos/guasha.mp4',
     badge: 'Tissue Mobilization'
   },
   {
@@ -97,8 +98,7 @@ export const MODALITIES = [
     name: 'Tui Na & Bodywork',
     shortDesc: 'Traditional Chinese medical massage incorporating acupressure, gentle traction, joint mobilization, and Thai massage stretches.',
     fullDesc: 'Tui Na is Chinese orthopedic bodywork targeting specific acupuncture points and muscular channels. Combined with Corinne\'s background in Thai massage and yoga, it relieves stubborn musculoskeletal tension and restores range of motion.',
-    image: '/assets/images/2025_bristleconebranding-112.jpg',
-    video: '/assets/videos/clientwork.mp4',
+    image: '/assets/images/2025_bristleconebranding-30.jpg',
     badge: 'Orthopedic Care'
   },
   {
@@ -106,7 +106,7 @@ export const MODALITIES = [
     name: 'Chinese Herbal Medicine',
     shortDesc: 'Custom-tailored herbal formulas addressing internal imbalances, digestion, sleep, hormones, and vitality.',
     fullDesc: 'Chinese Herbal Medicine uses sophisticated, centuries-tested botanical formulations tailored precisely to your unique constitution and diagnostic pattern. Herbs are prescribed in high-potency granules, pills, or teas to provide ongoing support between visits.',
-    image: '/assets/images/2025_bristleconebranding-252.jpg',
+    image: '/assets/images/herbs.jpeg',
     badge: 'Botanical Medicine'
   },
   {
@@ -114,15 +114,15 @@ export const MODALITIES = [
     name: 'Celluma LED Light Therapy',
     shortDesc: 'FDA-cleared medical LED phototherapy that reduces cellular inflammation and stimulates collagen synthesis.',
     fullDesc: 'Celluma LED light therapy delivers specific wavelengths of blue, red, and near-infrared light into target tissues. It stimulates cellular ATP production, decreases inflammatory cytokines, accelerates wound healing, and enhances skin health.',
-    image: '/assets/images/2025_bristleconebranding-188.jpg',
+    image: '/assets/images/celluma.jpeg',
     badge: 'Advanced Phototherapy'
   },
   {
     id: 'cosmetic',
     name: 'Cosmetic Acupuncture',
-    shortDesc: 'Holistic facial rejuvenation using micro-needles and light therapy to tone facial muscles and boost collagen.',
-    fullDesc: 'A natural, non-invasive alternative to cosmetic procedures. Gentle facial micro-needling stimulates local collagen and elastin production while balancing internal constitutional health, resulting in radiant, toned, and refreshed skin.',
-    image: '/assets/images/2025_bristleconebranding-36.jpg',
+    shortDesc: 'Holistic facial rejuvenation using needling and light therapy to tone facial muscles and boost collagen.',
+    fullDesc: 'A natural, non-invasive alternative to cosmetic procedures. Gentle facial needling stimulates local collagen and elastin production while balancing internal constitutional health, resulting in radiant, toned, and refreshed skin.',
+    image: '/assets/images/2025_bristleconebranding-25.jpg',
     badge: 'Natural Rejuvenation'
   }
 ];
@@ -184,6 +184,7 @@ export const CONDITIONS_TREATED = [
     conditions: [
       'Frequent colds, sinus congestion, and seasonal allergies',
       'Post-viral fatigue and lingering coughs',
+      'Long COVID symptoms',
       'Autoimmune condition management',
       'Chronic low energy and chronic fatigue'
     ]
@@ -193,39 +194,40 @@ export const CONDITIONS_TREATED = [
 export const PRICING_PLANS = [
   {
     name: 'Initial Consultation & Treatment',
-    duration: '75 – 90 Minutes',
-    price: '$110',
-    description: 'Mandatory for all new patients. Includes an in-depth health history intake, pulse & tongue diagnosis, custom treatment plan, and full acupuncture session.',
+    duration: '75 Minutes',
+    price: '$140',
+    description: 'For new patients to the clinic. Includes an in-depth health history intake, pulse & tongue diagnosis, custom treatment plan, and full acupuncture session.',
     features: [
       'Comprehensive holistic health evaluation',
       'Tongue and radial pulse TCM diagnosis',
       'Full personalized acupuncture treatment',
-      'May include cupping, moxa, or bodywork as indicated',
+      'May include cupping, moxa, electric stimulation, ear seeds, or bodywork as indicated',
       'Personalized dietary and herbal recommendations',
       '24-hour follow-up check-in'
     ],
     popular: true,
-    bookingLink: SITE_INFO.appointmentUrl
+    bookingLink: 'https://app.acuityscheduling.com/schedule/c038d098/appointment/8227890'
   },
   {
     name: 'Acupuncture Follow-Up',
     duration: '60 Minutes',
-    price: '$85',
-    description: 'Ongoing personalized treatment tailored to your current constitution, symptoms, and healing progression.',
+    price: '$95',
+    description: 'A personalized ongoing treatment tailored to your current constitution, symptoms, and healing progression.',
     features: [
       'Check-in and symptom progression review',
       'Targeted acupuncture point prescription',
-      'Integrated cupping, gua sha, or moxa as needed',
-      'Ongoing herbal and lifestyle adjustments'
+      'Integrated cupping, gua sha, moxa, electric stimulation, ear seeds, or bodywork as needed',
+      'Ongoing herbal and lifestyle adjustments',
+      'Cupping only 30 minute appointments available for established patients for $50'
     ],
     popular: false,
-    bookingLink: SITE_INFO.appointmentUrl
+    bookingLink: 'https://app.acuityscheduling.com/schedule/c038d098/appointment/8227899'
   },
   {
     name: 'Acupuncture + Celluma LED',
     duration: '60 Minutes',
-    price: '$105',
-    description: 'Combines full acupuncture with FDA-cleared Celluma medical phototherapy for boosted pain relief and cellular repair.',
+    price: '$110',
+    description: 'Combines full acupuncture with the healing benefits of FDA-cleared Celluma medical phototherapy for boosted recovery.',
     features: [
       'Complete acupuncture treatment',
       'Targeted 30-min Celluma LED light therapy',
@@ -233,32 +235,64 @@ export const PRICING_PLANS = [
       'Stimulates cellular ATP and collagen repair'
     ],
     popular: false,
-    bookingLink: SITE_INFO.appointmentUrl
+    bookingLink: 'https://app.acuityscheduling.com/schedule/c038d098/appointment/11978641'
   },
   {
     name: 'Cosmetic Facial Acupuncture',
     duration: '75 Minutes',
-    price: '$130',
-    description: 'Natural facial rejuvenation targeting fine lines, facial muscle tone, lymphatic drainage, and full-body vitality.',
+    price: '$170',
+    description: 'Facial acupuncture and Celluma LED therapy designed to improve skin complexion, fine lines, and facial muscle tone.',
     features: [
-      'Facial micro-needling and constitutional body needles',
+      'Facial needling and constitutional body needles',
       'Gentle facial gua sha & jade rolling',
       'Celluma LED light rejuvenation treatment',
-      'Non-invasive, no downtime'
+      'Non-invasive, natural glow with no downtime',
+      '10% discount offered for 10 pack purchase'
     ],
     popular: false,
-    bookingLink: SITE_INFO.appointmentUrl
+    bookingLink: 'https://app.acuityscheduling.com/schedule/c038d098/appointment/11977707'
+  },
+  {
+    name: 'Herb Consult',
+    duration: '30 Minutes',
+    price: '$55',
+    priceNote: '+ cost of herbs',
+    description: 'A 30-minute appointment for established patients to evaluate internal health patterns and prescribe custom botanical formulas.',
+    features: [
+      'For established patients only',
+      'Detailed TCM diagnostic intake, tongue, and pulse assessment',
+      'Customized Chinese herbal formula prescription',
+      'High-potency granules, capsules, or topical formulas'
+    ],
+    popular: false,
+    bookingLink: 'https://app.acuityscheduling.com/schedule/c038d098/appointment/8227912'
+  },
+  {
+    name: 'Body Work',
+    duration: '60 or 90 Minutes',
+    price: '$100 / $135',
+    description: 'A hands on session offering a customized combination of Asian body work styles including Tui Na, Shiatsu and Thai Yoga Massage.',
+    features: [
+      'For established patients only',
+      'Chinese medical massage (Tui Na) applied to acupuncture points',
+      'Assisted Thai stretching and joint mobilization',
+      'Deep acupressure and structural tension release',
+      'Ideal for needle-sensitive patients or musculoskeletal complaints',
+      'Available in 60-min ($100) or 90-min ($135) sessions'
+    ],
+    popular: false,
+    callToSchedule: true
   }
 ];
 
 export const FAQS = [
   {
     question: 'What is acupuncture and how does it work?',
-    answer: "Acupuncture is an ancient modality of Traditional Chinese Medicine that involves the insertion of sterile, single-use, hair-thin filiform needles into specific energetic and anatomical points on the body. Modern Western medical research demonstrates that acupuncture stimulates peripheral nerves, reduces local and systemic inflammation, triggers the release of endorphins and neurotransmitters, and improves blood flow. In Chinese Medicine theory, acupuncture regulates the flow of Qi (vital energy) through channels called meridians—clearing stagnation where there is excess or pain, and nourishing areas that are deficient or depleted."
+    answer: "Acupuncture is an ancient modality of Traditional Chinese Medicine that involves the insertion of sterile, single-use, hair-thin filiform needles into specific energetic and anatomical points on the body. Modern Western medical research demonstrates that acupuncture stimulates peripheral nerves, reduces local and systemic inflammation, triggers the release of endorphins and neurotransmitters, and improves blood flow. In Chinese Medicine theory, acupuncture regulates the flow of Qi (vital energy) through channels called meridians, clearing stagnation where there is pain and nourishing areas that are depleted."
   },
   {
     question: 'Will it hurt?',
-    answer: "Acupuncture needles are exceptionally thin—scarcely thicker than a strand of human hair. Unlike hollow hypodermic needles used for drawing blood or injections, acupuncture needles are solid and flexible, gently parting the tissue. Most patients feel very little upon insertion. You may experience a slight initial tap, followed by a sensation of warmth, heaviness, tingling, or a pleasant dull ache known as 'De Qi' (the arrival of Qi). Most people find the treatment deeply calming and frequently fall into a peaceful nap on the table."
+    answer: "Acupuncture needles are exceptionally thin, scarcely thicker than a strand of human hair. Unlike hollow hypodermic needles used for drawing blood or injections, acupuncture needles are solid and flexible, gently parting the tissue. Most patients feel very little upon insertion. You may experience a slight initial tap, followed by a sensation of warmth, heaviness, tingling, or a pleasant dull ache known as 'De Qi' (the arrival of Qi). Most people find the treatment deeply calming and frequently fall into a peaceful nap on the table."
   },
   {
     question: 'Is acupuncture safe?',
@@ -274,7 +308,7 @@ export const FAQS = [
   },
   {
     question: 'What should I do before arriving for my treatment?',
-    answer: "Please arrive 10 to 15 minutes before your scheduled appointment so you can decompress, enjoy complimentary herbal tea or water, and settle in without feeling rushed. Wear loose, comfortable clothing that can easily be rolled up past the elbows and knees. We recommend having a light meal or snack 1 to 2 hours prior; avoid coming on an empty stomach, excessively fatigued, or after consuming alcohol or recreational substances."
+    answer: "Please arrive 5 to 10 minutes before your scheduled appointment so you can decompress, enjoy complimentary herbal tea or water, and settle in without feeling rushed. Wear loose, comfortable clothing that can easily be rolled up past the elbows and knees. We recommend having a light meal or snack 1 to 2 hours prior; avoid coming on an empty stomach, excessively fatigued, or after consuming alcohol or recreational substances."
   },
   {
     question: 'What should I expect after a treatment?',
@@ -312,34 +346,48 @@ export const RESEARCH_STUDIES = [
 
 export const GALLERY_IMAGES = [
   {
-    src: '/assets/images/2025_bristleconebranding-201.jpg',
-    caption: 'Welcoming treatment clinic space in Northwest Denver',
-    aspect: 'wide'
-  },
-  {
-    src: '/assets/images/2025_bristleconebranding-223.jpg',
-    caption: 'Gentle, sterile filiform acupuncture treatment',
+    id: 'clinic-care-92',
+    src: '/assets/images/2025_bristleconebranding-92.jpg',
+    alt: 'Bristlecone Wellness clinical care and holistic acupuncture',
+    type: 'image',
     aspect: 'portrait'
   },
   {
-    src: '/assets/images/2025_bristleconebranding-172.jpg',
-    caption: 'Targeted myofascial cupping therapy',
-    aspect: 'portrait'
+    id: 'treatment-room-293',
+    src: '/assets/images/2025_bristleconebranding-293.jpg',
+    alt: 'Serene clinic treatment room in Northwest Denver',
+    type: 'image',
+    aspect: 'landscape'
   },
   {
-    src: '/assets/images/2025_bristleconebranding-135.jpg',
-    caption: 'Comprehensive TCM pulse and tongue diagnostic consultation',
-    aspect: 'wide'
-  },
-  {
+    id: 'herbal-dispensary-252',
     src: '/assets/images/2025_bristleconebranding-252.jpg',
-    caption: 'Customized herbal botanical dispensary formulations',
+    alt: 'Custom botanical herbal formulations and dispensary',
+    type: 'image',
     aspect: 'portrait'
   },
   {
-    src: '/assets/images/2025_bristleconebranding-188.jpg',
-    caption: 'Celluma LED phototherapy and restorative care',
+    id: 'client-session-video',
+    src: '/assets/images/clientwork_poster.jpg',
+    video: '/assets/videos/clientwork.mp4',
+    alt: 'Clinical assessment and treatment in motion',
+    type: 'video',
+    badge: 'Watch Session in Motion',
+    aspect: 'landscape'
+  },
+  {
+    id: 'cosmetic-care-36',
+    src: '/assets/images/2025_bristleconebranding-36.jpg',
+    alt: 'Gentle facial rejuvenation acupuncture',
+    type: 'image',
     aspect: 'portrait'
+  },
+  {
+    id: 'acupuncture-classic',
+    src: '/assets/images/accupuncture.jpeg',
+    alt: 'Precise therapeutic acupuncture treatment',
+    type: 'image',
+    aspect: 'landscape'
   }
 ];
 
@@ -353,63 +401,48 @@ export const GOOGLE_REVIEWS_SUMMARY = {
 export const FEATURED_REVIEWS = [
   {
     id: 1,
-    author: 'Sarah M.',
+    author: 'Kristina F.',
     rating: 5,
-    relativeTime: 'Verified Patient',
-    category: 'Chronic Pain & Sciatica',
-    treatment: 'Acupuncture & Cupping',
-    text: "Corinne is incredible! I came in with severe lower back pain and sciatica that had been bothering me for months. After just a few treatments combining acupuncture and cupping, the pain decreased dramatically and I have my full mobility back. She truly listens to what is going on with your whole body.",
-    highlight: 'Pain decreased dramatically and I have my full mobility back'
+    category: 'Pain Relief & Bodywork',
+    treatment: 'Acupuncture & Bodywork',
+    text: "Corinne is incredibly talented, thoughtful, and genuinely cares about helping her patients feel better. Every session is thorough, and she takes the time to really listen and understand what's going on before creating a treatment plan. I've had the best results with her of any acupuncturist I've seen. I consistently leave feeling better, and her treatments have made a huge difference in my overall well-being. Her bodywork is also exceptional—it has helped relieve my shoulder and back pain more than I expected. If you're looking for someone who is kind, knowledgeable, and truly invested in your health, you won't find anyone better.",
+    highlight: "I've had the best results with her of any acupuncturist I've seen"
   },
   {
     id: 2,
-    author: 'Michael T.',
+    author: 'Melissa B.',
     rating: 5,
-    relativeTime: 'Verified Patient',
-    category: 'Sports Injury & Bodywork',
-    treatment: 'Orthopedic Acupuncture & Tui Na',
-    text: "As an active runner and climber, I put my body through a lot of wear and tear. Corinne's deep anatomical knowledge, gentle needle technique, and integrative bodywork have been game changers for my shoulder recovery and knee stiffness. She is hands down the best acupuncturist in Denver.",
-    highlight: 'Hands down the best acupuncturist in Denver'
+    category: 'Stress & Holistic Care',
+    treatment: 'Personalized Holistic Care',
+    text: "I've been seeing Cori for acupuncture and couldn't be more grateful for the care she provides. She's incredibly thorough, attentive, and truly listens to my concerns. Each session feels personalized—she takes her time to make sure everything is addressed and that I leave feeling better, both physically and mentally. You can tell she genuinely cares about her patients’ wellness, not just symptoms. Highly recommend Cori to anyone looking for thoughtful, holistic care.",
+    highlight: 'Each session feels personalized and she truly listens to my concerns'
   },
   {
     id: 3,
-    author: 'Amanda K.',
+    author: 'Alexis A.',
     rating: 5,
-    relativeTime: 'Verified Patient',
-    category: 'Stress, Sleep & Nervous System',
-    treatment: 'Restorative Acupuncture & Moxa',
-    text: "Corinne is such a gifted, compassionate healer. She takes the time to thoroughly understand your health history and creates such a calming, serene environment. I was dealing with severe work burnout and insomnia—I leave every session feeling completely grounded and now sleep through the night.",
-    highlight: 'Leave every session feeling completely grounded'
+    category: 'Stress & Holistic Care',
+    treatment: 'Traditional Chinese Medicine',
+    text: "I can't recommend Corinne highly enough! She truly prioritizes her patients’ well-being, taking the time to listen and understand individual needs before tailoring treatments accordingly. Her knowledge and expertise in Chinese medicine are evident in the incredible care she provides. Not only is she skilled and thorough, but she also creates a warm and welcoming environment that makes every visit a positive experience. I always leave feeling better—both physically and mentally—knowing I’m in such capable hands. If you're looking for a practitioner who genuinely cares and does an amazing job, look no further!",
+    highlight: 'Creates a warm, welcoming environment that makes every visit a positive experience'
   },
   {
     id: 4,
-    author: 'Jessica L.',
+    author: 'Scott P.',
     rating: 5,
-    relativeTime: 'Verified Patient',
-    category: 'Digestive Health & Herbs',
-    treatment: 'Acupuncture & Custom Herbal Formula',
-    text: "I started seeing Corinne for chronic digestive issues and fatigue after trying so many conventional options without relief. Her combination of acupuncture, dietary guidance, and herbal formulas has transformed my gut health. I have more steady energy than I've had in years!",
-    highlight: 'Transformed my gut health and steady energy'
+    category: 'Pain Relief & Bodywork',
+    treatment: 'Acupuncture & Cupping',
+    text: "Finding an acupuncturist who genuinely cares, is kind, and highly skilled, is so tough these days! Cori is all of these things and more! I have been going to see her for years now and every time I leave after an appointment, I have learned something new and feel like a new person. Honestly, I was very skeptical about acupuncture before seeing her, but Cori helped explain everything and made me feel safe/comfortable on my first visit. I never feel like just a number in her office. She spends the time needed with me which I appreciate. On top of just acupuncture, she always helps me with cupping too. Her rates are hard to beat as well for the dedication she puts into each appointment. Highly recommended!",
+    highlight: 'Every time I leave after an appointment, I feel like a new person'
   },
   {
     id: 5,
-    author: 'David R.',
+    author: 'Marni C.',
     rating: 5,
-    relativeTime: 'Verified Patient',
-    category: 'First-Time Acupuncture Patient',
-    treatment: 'Initial Consultation & Acupuncture',
-    text: "I was honestly a bit nervous about needles for my first acupuncture session, but Corinne explained every step with so much patience and care. The needles were virtually painless, and I actually fell asleep on the table! The clinic is spotless and welcoming. 10/10 recommend.",
-    highlight: 'Needles were virtually painless, fell asleep on the table'
-  },
-  {
-    id: 6,
-    author: 'Elena P.',
-    rating: 5,
-    relativeTime: 'Verified Patient',
-    category: "Women's Health & Hormones",
-    treatment: 'Acupuncture & Lifestyle Counseling',
-    text: "Corinne has been an essential part of my wellness routine for women's health and hormonal balance. Her holistic and thoughtful approach helped regulate my cycle naturally. Her warmth, knowledge of Chinese medicine, and intuitive touch are unmatched.",
-    highlight: 'Warmth, knowledge of Chinese medicine, and intuitive touch'
+    category: 'Pain Relief & Bodywork',
+    treatment: 'Ongoing Restorative Care',
+    text: "Corinne is so wonderful. I have been going to Bristlecone for a year now and my body has felt so much better overall. She is intuitive, great at listening to and addressing concerns and deeply cares about her client’s wellbeing. I plan to continue seeing her for treatment for as long as I can!",
+    highlight: 'Intuitive, great at listening, and deeply cares about her client’s wellbeing'
   }
 ];
 

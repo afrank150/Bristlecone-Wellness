@@ -15,6 +15,7 @@ bristlecone-wellness.code-workspace
 # misc
 .DS_Store
 .vscode/
+.deploy.env
 .env.local
 .env.development.local
 .env.test.local

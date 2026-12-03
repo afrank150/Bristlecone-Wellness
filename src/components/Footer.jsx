@@ -18,16 +18,11 @@ export default function Footer() {
               <img
                 src="/assets/logo.svg"
                 alt="Bristlecone Wellness Pine Logo"
-                className="w-10 h-10 object-contain brightness-125"
+                className="w-9 h-9 object-contain brightness-125"
               />
-              <div className="flex flex-col">
-                <span className="font-display text-xl font-bold tracking-wider text-white">
-                  BRISTLECONE
-                </span>
-                <span className="text-[10px] tracking-[0.25em] uppercase text-emerald-400 font-medium">
-                  Wellness & Acupuncture
-                </span>
-              </div>
+              <span className="font-display text-xl sm:text-2xl font-bold tracking-wider text-white">
+                Bristlecone Wellness
+              </span>
             </div>
 
             <p className="text-stone-400 text-xs sm:text-sm leading-relaxed max-w-sm">
@@ -83,7 +78,14 @@ export default function Footer() {
             <div className="space-y-2.5 text-xs sm:text-sm text-stone-400">
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                <span>{SITE_INFO.address}, {SITE_INFO.cityStateZip}</span>
+                <a
+                  href={SITE_INFO.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition"
+                >
+                  {SITE_INFO.address}, {SITE_INFO.cityStateZip}
+                </a>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-emerald-400 shrink-0" />

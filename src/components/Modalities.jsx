@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Play, X, Sparkles, Layers, ArrowRight } from 'lucide-react';
+import { Play, X, Sparkles, Sun, ArrowRight } from 'lucide-react';
 import { MODALITIES, SITE_INFO } from '../data/siteContent';
 
 export default function Modalities() {
@@ -13,7 +13,7 @@ export default function Modalities() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
           <div className="inline-flex items-center gap-2 text-[#468966] text-xs sm:text-sm font-bold tracking-wider uppercase mb-3">
-            <Layers className="w-4 h-4" />
+            <Sun className="w-4 h-4" />
             <span>Holistic Treatment Modalities</span>
           </div>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-[#1e3a2c] font-bold tracking-tight mb-4">
@@ -21,30 +21,25 @@ export default function Modalities() {
           </h2>
           <p className="text-stone-600 text-base sm:text-lg leading-relaxed">
             Traditional Chinese Medicine utilizes a comprehensive spectrum of therapies. 
-            Depending on your specific pattern, treatments seamlessly integrate needling, suction, heat, bodywork, and botanical medicine.
+            Depending on your specific pattern, treatments seamlessly integrate needling, cupping, heat, bodywork, and botanical medicine.
           </p>
         </div>
 
-        {/* Modalities Arched Grid */}
+        {/* Modalities Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7 sm:gap-8">
           {MODALITIES.map((item) => (
             <div
               key={item.id}
-              className="group flex flex-col bg-[#faf9f5] rounded-t-full rounded-b-[2rem] p-3 pb-6 border border-stone-200/90 hover:border-emerald-300 shadow-sm hover:shadow-lg transition-all duration-300"
+              className="group flex flex-col bg-[#faf9f5] rounded-3xl p-3.5 pb-6 border border-stone-200/90 hover:border-emerald-300 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden"
             >
-              {/* Arched Window Image Frame */}
-              <div className="relative h-60 w-full rounded-t-full rounded-b-2xl overflow-hidden bg-stone-100 mb-4">
+              {/* Rounded Square Image Frame */}
+              <div className="relative aspect-square w-full rounded-2xl overflow-hidden isolate [transform:translateZ(0)] bg-stone-100 mb-4 border border-stone-200/60">
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 will-change-transform"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
-                
-                {/* Pill Badge */}
-                <span className="absolute top-4 left-1/2 -translate-x-1/2 bg-white/95 backdrop-blur-sm text-stone-800 text-[10px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
-                  {item.badge}
-                </span>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity pointer-events-none" />
 
                 {item.video && (
                   <button
@@ -91,44 +86,6 @@ export default function Modalities() {
           ))}
         </div>
 
-        {/* Arched Video Showcase Banner */}
-        <div className="mt-16 bg-[#eef4f0] rounded-[2.5rem] p-8 sm:p-12 border border-[#2a5740]/15 flex flex-col lg:flex-row items-center justify-between gap-8">
-          <div className="space-y-2 text-center lg:text-left">
-            <span className="text-xs uppercase font-bold tracking-widest text-[#346e50]">
-              Authentic Clinical Practice
-            </span>
-            <h3 className="font-display text-2xl sm:text-3xl font-bold text-stone-900">
-              Curious what a treatment looks like?
-            </h3>
-            <p className="text-stone-600 text-sm sm:text-base max-w-xl">
-              Watch real video clips inside our clinic showing gentle acupuncture, cupping, and restorative orthopedic bodywork.
-            </p>
-          </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            <button
-              onClick={() => setActiveVideo('/assets/videos/acupuncture.mp4')}
-              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-semibold px-5 py-3 rounded-full border border-stone-200 shadow-sm transition"
-            >
-              <Play className="w-3.5 h-3.5 text-[#346e50] fill-current" />
-              <span>Acupuncture Demo</span>
-            </button>
-            <button
-              onClick={() => setActiveVideo('/assets/videos/cupping.mp4')}
-              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-semibold px-5 py-3 rounded-full border border-stone-200 shadow-sm transition"
-            >
-              <Play className="w-3.5 h-3.5 text-[#346e50] fill-current" />
-              <span>Cupping Therapy</span>
-            </button>
-            <button
-              onClick={() => setActiveVideo('/assets/videos/clientwork.mp4')}
-              className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 text-xs sm:text-sm font-semibold px-5 py-3 rounded-full border border-stone-200 shadow-sm transition"
-            >
-              <Play className="w-3.5 h-3.5 text-[#346e50] fill-current" />
-              <span>Orthopedic Bodywork</span>
-            </button>
-          </div>
-        </div>
-
       </div>
 
       {/* Video Modal Player */}
@@ -145,6 +102,8 @@ export default function Modalities() {
             <video
               src={activeVideo}
               controls
+              controlsList="nodownload"
+              onContextMenu={(e) => e.preventDefault()}
               autoPlay
               className="w-full max-h-[75vh] object-contain"
             />
